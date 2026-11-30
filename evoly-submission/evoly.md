@@ -43,5 +43,5 @@ using TypeScript, Pug, CSS, Vite, and Vituum.
 
 - **Deployment:** [Jingle Shop](https://vicadin.github.io/jingle-shop/)
 - **Repository:** [vicadin/jingle-shop](https://github.com/vicadin/jingle-shop)
-- **Task board:** <!-- Add the task board URL -->
+- **Task board:** [Screenshot](./trello.png)
 - **Interview video (as candidate):** <!-- Add the interview video URL -->
