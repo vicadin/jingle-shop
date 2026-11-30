@@ -11,7 +11,6 @@ export const getBestproducts = (
   const sortedIds = [...data]
     .sort((a, b) => Number(b.quantity) - Number(a.quantity))
     .map((el) => {
-      console.log('el', el);
       return el.product.id;
     });
 

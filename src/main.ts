@@ -107,7 +107,6 @@ if (timerContainer) {
   timerContainer.replaceChildren(timer());
 }
 
-console.log(cards);
 if (cards) {
   sectionBestRender(cards);
   initCards(cards);
